@@ -2,7 +2,7 @@
 
 #### Adicionar pacote
 ```
-dotnet add package GravatarLmc
+dotnet add package GravatarLmc --version 1.0.0
 ```
 
 #### Code
