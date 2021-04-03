@@ -5,7 +5,7 @@
 dotnet add package GravatarLmc --version 1.0.0
 ```
 
-#### Code
+#### Código
 ```csharp
 using GravatarLmc
 
